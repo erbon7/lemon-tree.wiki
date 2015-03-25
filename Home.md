@@ -5,10 +5,9 @@ facilitating and encouraging collaborations between developers. Module networks 
 
 ## Download ##
 
-Binaries (Java jar and libraries) are available from [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing).
+Binaries (Java jar, Javadoc and libraries packages) are available from our [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing) repository.
  
 ## Release info ##
-
 
 ### Version 3.0.`*` ###
 
