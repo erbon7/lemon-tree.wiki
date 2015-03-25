@@ -5,7 +5,7 @@ facilitating and encouraging collaborations between developers. Module networks 
 
 ## Download ##
 
-Binaries (Java jar, Javadoc and libraries packages) are available from our [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing) repository.
+Binaries (Java jar, Javadoc and libraries packages) for the latest release (and for older versions) of lemon-tree are available from our [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing) repository.
  
 ## Release info ##
 
