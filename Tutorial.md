@@ -2,7 +2,7 @@
 
 # Copyright and License #
 
-Copyright (c) 2007-2014 Eric Bonnet & Tom Michoel.
+Copyright (c) 2007-2015 Eric Bonnet & Tom Michoel.
 
 Lemon-Tree is free software, released under the terms of the GNU general
 Public License (GPL) v2 ([link](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)).
