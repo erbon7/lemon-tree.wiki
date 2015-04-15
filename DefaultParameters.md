@@ -67,3 +67,5 @@ The following is a list of parameters that can be changed via the command line. 
 |draw\_experiment\_color| false | use a color code associated to experiments|
 
   * The default settings mean that the color gradient is defined separately for each module based on the mean expression level of genes in the module (as opposed to all genes in the data) and that the regulator panel uses the same color gradient as the module genes. When combining different types of regulator data, setting use\_regulator\_mean to true is recommended.
+
+  * If you want to color code the experiments, you should use the -draw\_experiment\_color followed by a file name. The file contains experiments numbers corresponding to the order of the experiments in the data file, followed by a space or a tab, followed by a color code. Valid color codes are: black, blue, cyan, darkGray, gray, green, yellow, lightGray, magenta, orange, pink, red. 
