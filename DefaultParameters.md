@@ -64,5 +64,6 @@ The following is a list of parameters that can be changed via the command line. 
 |map\_file| none | name of 2-column txt file mapping IDs used for clustering to IDs used for figures (e.g. to print gene symbols instead of transcript IDs)|
 |cut\_level| 0 | cut the regulation tree at a given depth for the figures (0 means no cutting)|
 |draw\_experiment\_names| true | include experiment names in the figures|
+|draw\_experiment\_color| false | use a color code associated to experiments|
 
   * The default settings mean that the color gradient is defined separately for each module based on the mean expression level of genes in the module (as opposed to all genes in the data) and that the regulator panel uses the same color gradient as the module genes. When combining different types of regulator data, setting use\_regulator\_mean to true is recommended.
