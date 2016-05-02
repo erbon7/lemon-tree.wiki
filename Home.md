@@ -40,7 +40,7 @@ Please cite this manuscript if you used Lemon-Tree in your research, in addition
 
 Current project members/developers are:
 
-  * [Eric Bonnet](http://eric.d.bonnet.free.fr) is a senior research engineer at the Institut Curie.
+  * [Eric Bonnet](http://eric.d.bonnet.free.fr) is a senior research engineer at the French CEA/CNG institute.
   * [Tom Michoel](http://lab.michoel.info) is a group leader at the Roslin Institute.
 
 Parts of the code ported from [LeMoNe](http://bioinformatics.psb.ugent.be/software/details/LeMoNe) were developed by:
