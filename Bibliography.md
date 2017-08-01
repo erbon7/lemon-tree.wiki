@@ -36,6 +36,8 @@ Papers in this section introduced new module network methods and algorithms, alo
 
   * **Bonnet E**, Calzone L, **Michoel T**. (2015) [Integrative multi-omics module network inference with Lemon-Tree](http://dx.doi.org/10.1371/journal.pcbi.1003983). PLoS Comput Biol 11(2): e1003983.
 
+  * Lu Y, Zhou X, Nardini C. (2017) [Dissection of the Module Networks Implementation “LemonTree”: Enhancements towards Applications in Metagenomics and Translation in Autoimmune Maladies] (http://dx.doi.org/10.1039/C7MB00248C). Molecular BioSystems.
+
 ### Applications ###
 
 Papers in this section applied existing module network methods to concrete biological and biomedical problems.
