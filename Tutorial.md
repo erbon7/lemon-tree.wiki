@@ -22,13 +22,14 @@ Coding crew:
   * Eric Bonnet
   * Anagha Joshi
   * Steven Maere
+  * Pau Erola
 
 Requirements:
-  * Java version 1.6 or higher installed.
+  * Java version 1.8 or higher installed.
 
 # Versioning  and downloads#
 
-The Lemon-Tree executable name (the `.jar` file) is formatted with a prefix (`lemontree`), followed by a version number, e.g. `v3.0`. The version number will of course be changed with subsequent releases, fixing bugs and/or adding new functionalities. In this document, we will always use the prefix `lemontree` without specifying the version number. Users should replace this name with the latest version of the `jar` file available. At this moment, the latest version is `3.0.5`. Binaries can be downloaded from our [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing) repository.
+The Lemon-Tree executable name (the `.jar` file) is formatted with a prefix (`lemontree`), followed by a version number, e.g. `v3.0`. The version number will of course be changed with subsequent releases, fixing bugs and/or adding new functionalities. In this document, we will always use the prefix `lemontree` without specifying the version number. Users should replace this name with the latest version of the `jar` file available. At this moment, the latest version is `3.1.0`. Older binary versions can be downloaded from our [Google drive](https://drive.google.com/folderview?id=0Bzj0HOAsmfNwd1NHOTFpcjM2eXc&usp=sharing) repository.
 
 # Installation #
 
@@ -166,6 +167,19 @@ The goal of this task is to calculate the GO category enrichment for each module
 
 ```
 java -jar lemontree.jar -task go_annotation -cluster_file tight_clusters.txt -go_annot_file gene_association.goa_human -go_ontology_file gene_ontology_ext.obo -go_ref_file all_gene_list -output_file go.txt
+```
+## Revamp task ##
+
+This task is aimed at maximizing the Bayesian co-expression clustering score of an existing module network while preserving the initial number of clusters, as described in [Erola, Bonnet and Michoel - Gene Regulatory Networks, 2019](https://doi.org/10.1007/978-1-4939-8882-2_13)([arxiv](https://arxiv.org/abs/1711.08927)). A threshold can be specified to avoid that genes are reassigned if the score gain is below this threshold and allowing the systematic tracking of the conservation and divergence of modules with respect to the initial partition. This task can be used to optimize an  existing  module  network  obtained  with  a  different  clustering  algorithm,  or  to optimize an existing module network for a different data matrix. The  “cluster_file”  is  a  simple  text  clustering  file,  like  the  one  obtained  in “tight_clusters”  step,  and  “reassign_thr”  is  the  score  gain  threshold  that  must  be reached to move a gene from one cluster to another.
+
+```
+java -jar lemontree.jar -task revamp -data_file data/expr_matrix.txt -cluster_file cluster_file.txt -reassign_thr 0.0 -output_file revamped_clusters.txt -node_clustering true
+```
+
+There's a multi-tissue version of "revamp" that incorporates prior information on physiological tissue similarity, as described in [Erola, Björkegren and Michoel - Bioinformatics, 2020](https://doi.org/10.1093/bioinformatics/btz805). To run this, we need to specify a "column_file" with prior tissue similarities. The format of this file is a simple text file with a numeric value [0..1] for each sample defining how much that sample will influence in the current clustering task. We suggest to derive the similarity coefficients using Pearson’s correlation, but other distance measures could be used.
+
+```
+java -jar lemontree.jar -task revamp -data_file data/expr_matrix.txt -cluster_file cluster_file.txt -reassign_thr 0.0 -output_file revamped_clusters.txt -column_file similarity_file.txt -node_clustering true
 ```
 
 # Advanced usage #
