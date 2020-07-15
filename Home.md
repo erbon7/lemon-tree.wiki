@@ -23,8 +23,8 @@ For this first public release of Lemon-Tree we have ported all of the data struc
 ## Where to go next? ##
 
   * Start with the step-by-step [tutorial](https://github.com/erbon7/lemon-tree/wiki/Tutorial).
-  * Read more about module networks and their applications in one of the many publications compiled in the [module network bibliography](https://github.com/eb00/lemon-tree/wiki/Bibliography).
-  * Compare features of Lemon-Tree to existing module network software tools in our [comparison table](https://github.com/eb00/lemon-tree/wiki/ModuleNetworkTools).
+  * Read more about module networks and their applications in one of the many publications compiled in the [module network bibliography](https://github.com/erbon7/lemon-tree/wiki/Bibliography).
+  * Compare features of Lemon-Tree to existing module network software tools in our [comparison table](https://github.com/erbon7/lemon-tree/wiki/ModuleNetworkTools).
   * Join the [discussion group](http://groups.google.com/group/lemon-tree-discuss) if the above does not answer all your questions.
   * And last but not least, if you are a developer and you are interested in porting your existing module network code to the Lemon-Tree project or you have ideas for further project extensions, or want to contribute for testing and documentation, please do not hesitate to clone this project, make modifications and send us a pull request!
 
@@ -34,7 +34,7 @@ The Lemon-Tree software (version 3.0.`*`) is described in the following publicat
 
   * Bonnet E, Calzone L, Michoel T. (2015) [Integrative multi-omics module network inference with Lemon-Tree](http://dx.doi.org/10.1371/journal.pcbi.1003983). PLoS Comput Biol 11(2): e1003983.
 
-Please cite this manuscript if you used Lemon-Tree in your research, in addition to any other relevant publications from the [module network bibliography](https://github.com/eb00/lemon-tree/wiki/Bibliography).
+Please cite this manuscript if you used Lemon-Tree in your research, in addition to any other relevant publications from the [module network bibliography](https://github.com/erbon7/lemon-tree/wiki/Bibliography).
 
 ## Who are we? ##
 
