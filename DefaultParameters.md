@@ -1,4 +1,4 @@
-The following is a list of parameters that can be changed via the command line. However, unless you know what you're doing, it's best to leave these unchanged and stick to the instructions in the [Tutorial](https://github.com/eb00/lemon-tree/wiki/Tutorial).
+The following is a list of parameters that can be changed via the command line. However, unless you know what you're doing, it's best to leave these unchanged and stick to the instructions in the [Tutorial](https://github.com/erbon7/lemon-tree/wiki/Tutorial).
 
 ## ganesh task ##
 
