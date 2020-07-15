@@ -22,7 +22,7 @@ For this first public release of Lemon-Tree we have ported all of the data struc
 
 ## Where to go next? ##
 
-  * Start with the step-by-step [tutorial](https://github.com/eb00/lemon-tree/wiki/Tutorial).
+  * Start with the step-by-step [tutorial](https://github.com/erbon7/lemon-tree/wiki/Tutorial).
   * Read more about module networks and their applications in one of the many publications compiled in the [module network bibliography](https://github.com/eb00/lemon-tree/wiki/Bibliography).
   * Compare features of Lemon-Tree to existing module network software tools in our [comparison table](https://github.com/eb00/lemon-tree/wiki/ModuleNetworkTools).
   * Join the [discussion group](http://groups.google.com/group/lemon-tree-discuss) if the above does not answer all your questions.
@@ -40,10 +40,10 @@ Please cite this manuscript if you used Lemon-Tree in your research, in addition
 
 Current project members/developers are:
 
-  * [Eric Bonnet](http://eric.d.bonnet.free.fr) is a senior research engineer at the French CEA/CNG institute.
-  * [Tom Michoel](http://lab.michoel.info) is a group leader at the Roslin Institute.
+  * [Eric Bonnet](http://eric.d.bonnet.free.fr) is a senior research engineer and group leader at the French CEA/CNG institute.
+  * [Tom Michoel](https://www.uib.no/en/persons/Tom.Luk.Robert.Michoel) is a professor and group leader at the University of Bergen.
 
 Parts of the code ported from [LeMoNe](http://bioinformatics.psb.ugent.be/software/details/LeMoNe) were developed by:
 
-  * [Anagha Joshi](http://www.roslin.ed.ac.uk/anagha-joshi)
+  * [Anagha Joshi](https://www.uib.no/en/persons/Anagha.Madhusudan.Joshi-Michoel)
   * [Steven Maere](http://www.psb.ugent.be/esb)
