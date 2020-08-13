@@ -9,9 +9,9 @@ Binaries (Java jar, Javadoc and libraries packages) for the latest release (and 
  
 ## Release info ##
 
-### Version 3.0.`*` ###
+### Introduction ###
 
-For this first public release of Lemon-Tree we have ported all of the data structures and algorithms from our previous tool [LeMoNe](http://bioinformatics.psb.ugent.be/software/details/LeMoNe) and developed a number of extensions and improvements, including:
+For the public release of Lemon-Tree (version 3 and above) we have ported all of the data structures and algorithms from our previous tool [LeMoNe](http://bioinformatics.psb.ugent.be/software/details/LeMoNe) and developed a number of extensions and improvements, including:
 
   * A complete Java implementation of all steps in the model learning process with uniform input/output format.
   * A novel algorithm based on rigorous algebraic results to reconstruct overlapping consensus clusters from an ensemble of clustering results, each of which may be overlapping or not.
@@ -30,7 +30,7 @@ For this first public release of Lemon-Tree we have ported all of the data struc
 
 ## Please cite ##
 
-The Lemon-Tree software (version 3.0.`*`) is described in the following publication, part of the [PLOS Computational Biology Software collection](http://www.ploscollections.org/article/browse/issue/info%3Adoi%2F10.1371%2Fissue.pcol.v03.i10):
+The Lemon-Tree software is described in the following publication, part of the [PLOS Computational Biology Software collection](http://www.ploscollections.org/article/browse/issue/info%3Adoi%2F10.1371%2Fissue.pcol.v03.i10):
 
   * Bonnet E, Calzone L, Michoel T. (2015) [Integrative multi-omics module network inference with Lemon-Tree](http://dx.doi.org/10.1371/journal.pcbi.1003983). PLoS Comput Biol 11(2): e1003983.
 
