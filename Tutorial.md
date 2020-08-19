@@ -205,7 +205,7 @@ java -jar lemontree.jar -task split_reg -data_file data/expr_matrix.txt -reg_fil
 
 # Building from source #
 
-To build the software from source, you can download anonymously the latest version (read-only) in the current directory with the following svn command:
+To build the software from source, you can download anonymously the latest version (read-only) in the current directory with the following git command:
 ```
 git clone https://github.com/erbon7/lemon-tree/ .
 ```
